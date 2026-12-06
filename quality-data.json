@@ -1,15 +1,15 @@
 {
   "_meta": {
     "description": "Arcturus API — Verified Source Quality Registry",
-    "generated": "2026-12-06T15:07:00.160Z",
+    "generated": "2026-12-06T23:51:21.063Z",
     "generator": "GitHub Actions / quality-scanner.yml",
     "note": "Scores updated automatically every 6 hours. Do not edit manually."
   },
   "mapple": {
-    "score": 68,
+    "score": 65,
     "label": "720p",
     "verified": true,
-    "avg_response_ms": 916
+    "avg_response_ms": 2453
   },
   "pstream": {
     "score": 82,
@@ -18,10 +18,10 @@
     "avg_response_ms": 0
   },
   "multiembed": {
-    "score": 71,
+    "score": 68,
     "label": "720p",
     "verified": true,
-    "avg_response_ms": 904
+    "avg_response_ms": 2437
   },
   "moviesapi": {
     "score": 68,
@@ -42,10 +42,10 @@
     "avg_response_ms": 0
   },
   "vidlink": {
-    "score": 80,
+    "score": 78,
     "label": "1080p",
     "verified": true,
-    "avg_response_ms": 325
+    "avg_response_ms": 778
   },
   "vidsrcXyz": {
     "score": 72,
@@ -60,10 +60,10 @@
     "avg_response_ms": 0
   },
   "vidsrcsu": {
-    "score": 73,
+    "score": 71,
     "label": "1080p",
     "verified": true,
-    "avg_response_ms": 557
+    "avg_response_ms": 1043
   },
   "vidsrcvip": {
     "score": 70,
@@ -72,16 +72,16 @@
     "avg_response_ms": 0
   },
   "2embed": {
-    "score": 58,
+    "score": 56,
     "label": "480p",
     "verified": true,
-    "avg_response_ms": 867
+    "avg_response_ms": 1990
   },
   "123embed": {
-    "score": 58,
+    "score": 56,
     "label": "480p",
     "verified": true,
-    "avg_response_ms": 780
+    "avg_response_ms": 1417
   },
   "111movies": {
     "score": 52,
@@ -108,10 +108,10 @@
     "avg_response_ms": 0
   },
   "vidfast": {
-    "score": 96,
+    "score": 95,
     "label": "4K",
     "verified": true,
-    "avg_response_ms": 1482
+    "avg_response_ms": 2832
   },
   "vidify": {
     "score": 50,
@@ -120,10 +120,10 @@
     "avg_response_ms": 0
   },
   "flicky": {
-    "score": 63,
+    "score": 62,
     "label": "720p",
     "verified": true,
-    "avg_response_ms": 1104
+    "avg_response_ms": 2731
   },
   "rive": {
     "score": 62,
@@ -138,22 +138,22 @@
     "avg_response_ms": 0
   },
   "nebula": {
-    "score": 63,
+    "score": 61,
     "label": "720p",
     "verified": true,
-    "avg_response_ms": 568
+    "avg_response_ms": 1892
   },
   "vidzee": {
-    "score": 88,
+    "score": 85,
     "label": "1080p",
     "verified": true,
-    "avg_response_ms": 714
+    "avg_response_ms": 2182
   },
   "spenflix": {
-    "score": 53,
+    "score": 51,
     "label": "480p",
     "verified": true,
-    "avg_response_ms": 615
+    "avg_response_ms": 1927
   },
   "vidsrccx": {
     "score": 48,
